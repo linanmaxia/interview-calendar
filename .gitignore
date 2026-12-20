@@ -1,0 +1,6 @@
+.DS_Store
+data.js
+*.local.*
+*.ics
+.env*
+private/
